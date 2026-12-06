@@ -2,11 +2,11 @@
   <button (click)="goToBack()">Back</button>
   <div class="detail" *ngIf="product">
     <div class="gallery">
-      <swiper [slidesPerView]="1">
-        <ng-template swiperSlide *ngFor="let img of product?.images">
+      <swiper-container slides-per-view="1" navigation="true">
+        <swiper-slide *ngFor="let img of product?.images">
           <img [src]="img" alt="img" />
-        </ng-template>
-      </swiper>
+        </swiper-slide>
+      </swiper-container>
     </div>
     <div>
       <h1>{{ product?.title }}</h1>

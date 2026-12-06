@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 
 @Component({
+  standalone: false,
   selector: 'app-mycart',
   templateUrl: './mycart.component.html',
   styleUrls: ['./mycart.component.scss']

@@ -7,6 +7,7 @@ import { ProductsService } from '../services/products.service';
 
 
 @Component({
+  standalone: false,
   selector: 'app-pages-detail',
   templateUrl: './pages-detail.component.html',
   styleUrls: ['./pages-detail.component.scss']

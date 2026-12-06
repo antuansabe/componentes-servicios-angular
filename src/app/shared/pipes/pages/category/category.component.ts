@@ -5,6 +5,7 @@ import { ProductsService } from 'src/app/services/products.service';
 import { Product } from 'src/app/models/product.model';
 
 @Component({
+  standalone: false,
   selector: 'app-category',
   templateUrl: './category.component.html',
   styleUrls: ['./category.component.scss']

@@ -21,13 +21,11 @@
     <button (click)="toggleProductDetail()">Close</button>
     <h1>{{ productChosen.title }}</h1>
     <p>{{ productChosen.description }}</p>
-    <swiper
-      [slidesPerView]="1"
-    >
-      <ng-template swiperSlide *ngFor="let img of productChosen.images">
+    <swiper-container slides-per-view="1" navigation="true">
+      <swiper-slide *ngFor="let img of productChosen.images">
         <img [src]="img" [alt]="productChosen.title">
-      </ng-template>
-    </swiper>
+      </swiper-slide>
+    </swiper-container>
     <p>{{ productChosen.description }}</p>
     <button (click)="updateProduct()"> Edit </button>
     <button (click)="deleteProduct()"> Delete </button>
