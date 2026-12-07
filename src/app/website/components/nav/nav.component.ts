@@ -3,6 +3,7 @@ import { CategoriesService } from 'src/app/services/categories.service';
 import { User } from 'src/app/models/user.model';
 import { Category } from 'src/app/models/product.model';
 @Component({
+  standalone: false,
   selector: 'app-nav',
   templateUrl: './nav.component.html',
   styleUrls: ['./nav.component.scss']

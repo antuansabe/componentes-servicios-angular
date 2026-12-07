@@ -3,6 +3,7 @@ import { Product, CreateProductDTO, UpdateProductDTO } from '../../../models/pro
 import { StoreService }  from '../../../services/store.service';
 import { ProductsService  } from '../../../services/products.service';
 @Component({
+  standalone: false,
   selector: 'app-products',
   templateUrl: './products.component.html',
   styleUrls: ['./products.component.scss']
