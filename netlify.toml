@@ -1,8 +1,11 @@
-[ build]
-publish = "dist/componentes-servicios"
+[build]
+  command = "npm run build"
+  publish = "dist/componentes-servicios"
 
-command = "ng build"
+[build.environment]
+  NODE_VERSION = "24"
+
 [[redirects]]
-from = " /*"
-to = "index.html"
-status = 200
+  from = "/*"
+  to = "/index.html"
+  status = 200
